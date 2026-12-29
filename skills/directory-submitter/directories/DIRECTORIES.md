@@ -39,6 +39,7 @@ Fields per directory are discovered during submission via browser automation —
 | 31 | KitPloit | https://www.kitploit.com/p/submit-tool.html | 57 | 2,100,000 |
 | 32 | Dev Hunt | https://devhunt.org/account/tools/new | 56 | 65,000 |
 | 33 | Afford Hunt | https://t.co/zZB1Yxgf8s | 56 | 80,000 |
+| - | RankInPublic (Zero-Auth API & MCP) | https://rankinpublic.xyz/api/agent/submit | 55 | 25,000 |
 | 34 | AI Finder | https://ai-finder.net/add | 54 | 263,000 |
 | 35 | Tekpon | https://tekpon.com/get-listed/ | 54 | 134,000 |
 | 36 | Launching Next | https://www.launchingnext.com/submit/ | 51 | 13,000 |
